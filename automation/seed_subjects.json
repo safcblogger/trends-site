@@ -1,0 +1,271 @@
+[
+ {
+  "slug": "krillion",
+  "title": "Krillion, a daily trivia game",
+  "tag": "Games",
+  "terms": [
+   "krillion",
+   "krillion game",
+   "krillion unlimited"
+  ],
+  "first_iso": "2026-10-05",
+  "what": "A free browser trivia game played once a day. Each round has seven questions and 25 seconds per answer, and rarer correct answers score more points. A paid \"unlimited\" mode and themed question packs also exist.",
+  "why": [
+   "Players compare scores with friends, which is the main reason it spreads (<a href=\"https://mobilesyrup.com/2026/11/30/trivia-game-krillion-dive-deep-rare-answers\" rel=\"noopener\" target=\"_blank\">MobileSyrup, 30 Nov 2026</a>).",
+   "A streamer, Ludwig, posted a high score while blindfolded by typing made-up words, and the game's own social account said the word \"James\" had been typed 1,275,309 times in two days (<a href=\"https://www.dexerto.com/twitch/krillion-creator-considers-scrapping-autocorrect-as-ludwig-gets-best-score-blindfolded-3431914/\" rel=\"noopener\" target=\"_blank\">Dexerto</a>).",
+   "Variants have followed, such as an unofficial Minecraft version (<a href=\"https://www.bisecthosting.com/blog/minellion-the-minecraft-krillion\" rel=\"noopener\" target=\"_blank\">BisectHosting</a>)."
+  ],
+  "open": "Sources disagree on the launch date (one says July 2026). It is not the same as \"One in a Krillion\", an unrelated Steam game. Searches for \"krillion unlimited\" suggest interest in the paid mode, but no source here says how many people pay.",
+  "src": [
+   [
+    "MobileSyrup",
+    "https://mobilesyrup.com/2026/11/30/trivia-game-krillion-dive-deep-rare-answers"
+   ],
+   [
+    "Dexerto",
+    "https://www.dexerto.com/twitch/krillion-creator-considers-scrapping-autocorrect-as-ludwig-gets-best-score-blindfolded-3431914/"
+   ],
+   [
+    "Straight Dope forum thread",
+    "https://boards.straightdope.com/t/krillion-another-daily-web-game-to-play/1035441.md"
+   ]
+  ],
+  "seo": {
+   "intent": "Mostly informational and navigational: people searching the name, the category (\"game\") and the paid upgrade (\"unlimited\"). That is three different needs, so three different pages.",
+   "who": "Games and quiz publishers, newsletter writers, and any brand that could run a quiz for its own audience.",
+   "content": [
+    "An explainer on how the scoring works and what the paid mode adds, since those are the questions the searches imply.",
+    "A \"games like Krillion\" comparison, which serves people who have already played.",
+    "A themed quiz built for your own sector, borrowing the format, not the name."
+   ],
+   "timing": "Searches first rose on 5 Oct and were still elevated on every one of the last 28 days. We have not found evidence of how long viral daily games last, so check the searches weekly before investing in more pages.",
+   "caution": "Do not copy the game's questions or branding. Daily \"answers\" pages are a different intent and can be unwelcome to players; judge that before writing one."
+  },
+  "status": "Sustained",
+  "published": 1,
+  "created": "2026-12-06",
+  "act0": 28
+ },
+ {
+  "slug": "gta-6",
+  "title": "GTA 6, Rockstar's next Grand Theft Auto",
+  "tag": "Games",
+  "terms": [
+   "gta 6",
+   "gta6"
+  ],
+  "first_iso": "2026-11-09",
+  "what": "The sixth main Grand Theft Auto game from Rockstar Games, announced for PlayStation 5 and Xbox Series X/S.",
+  "why": [
+   "Coverage in our search results gives a release date of 19 November 2026, after earlier delays from 2025 and then May 2026 (<a href=\"https://www.tomsguide.com/uk/news/gta-6\" rel=\"noopener\" target=\"_blank\">Tom&#x27;s Guide</a>, <a href=\"https://destructoid.com/gta-6-official-release-date-window-and-trailers\" rel=\"noopener\" target=\"_blank\">Destructoid</a>).",
+   "The rise in UK searches begins ten days before that date, which fits a launch approaching, but no source we read links the two directly."
+  ],
+  "open": "The articles found are dated no later than February 2026, so we cannot confirm from them that the game launched on 19 November, or what drove the search peak that week. Check Rockstar's own site before quoting a date.",
+  "src": [
+   [
+    "Tom's Guide",
+    "https://www.tomsguide.com/uk/news/gta-6"
+   ],
+   [
+    "Destructoid",
+    "https://destructoid.com/gta-6-official-release-date-window-and-trailers"
+   ],
+   [
+    "GamesRadar",
+    "https://www.gamesradar.com/gta-6-release-date-news-trailers-map-gameplay-rumours/"
+   ]
+  ],
+  "seo": {
+   "intent": "Informational (\"release date\", \"platforms\") moving towards transactional (buying, which console, will it run) as launch passes.",
+   "who": "Games retailers, console and PC hardware sellers, gaming publishers, YouTube channels.",
+   "content": [
+    "A single guide on release date, platforms and price that you keep updated at the same address.",
+    "A hardware angle for retailers: which console or accessories to buy, written once the platforms are confirmed.",
+    "Post-launch guides (tips, maps, requirements) once the game is out."
+   ],
+   "timing": "Searches rose on 9 Nov and stayed elevated. A major franchise tends to keep interest for a long period, but our data covers only weeks.",
+   "caution": "Release details have changed before. Dated claims go stale fast, so show a last-checked date and cite Rockstar. Avoid rumour pages that cannot be sourced."
+  },
+  "status": "Sustained",
+  "published": 1,
+  "created": "2026-12-06",
+  "act0": 25
+ },
+ {
+  "slug": "im-a-celeb-2026",
+  "title": "I'm a Celebrity... Get Me Out of Here! 2026",
+  "tag": "TV",
+  "terms": [
+   "im a celeb 2026"
+  ],
+  "first_iso": "2026-11-01",
+  "what": "ITV's annual reality series, filmed in South Africa this year and hosted by Ant and Dec. This is the 26th series.",
+  "why": [
+   "The series started on Monday 16 November 2026, a day later than usual because of an England football match clash (<a href=\"https://www.capitalfm.com/news/tv-film/im-a-celebrity/2026-start-date-revealed/\" rel=\"noopener\" target=\"_blank\">Capital FM</a>).",
+   "ITV published the line-up on 10 November, naming Wayne Rooney among the contestants (<a href=\"https://www.itv.com/news/2026-11-10/im-a-celebrity-2026-find-out-the-full-lineup\" rel=\"noopener\" target=\"_blank\">ITV News</a>). Searches began rising on 1 November, in the run-up to that announcement, which fits speculation about who would take part."
+  ],
+  "open": "Searches stay elevated as long as the show runs; we have not established what individual searches (contestants, votes, trials) make up the interest, because the related-query data is not collected in this example.",
+  "src": [
+   [
+    "ITV News: line-up",
+    "https://www.itv.com/news/2026-11-10/im-a-celebrity-2026-find-out-the-full-lineup"
+   ],
+   [
+    "Capital FM: start date",
+    "https://www.capitalfm.com/news/tv-film/im-a-celebrity/2026-start-date-revealed/"
+   ],
+   [
+    "What to Watch: line-up",
+    "https://www.whattowatch.com/reality/im-a-celeb/im-a-celebrity-2026-full-line-up-and-secrets-revealed"
+   ]
+  ],
+  "seo": {
+   "intent": "Mixed: informational (who is in it, when it is on) and live (results, who left). Many searches are short-lived, tied to each episode.",
+   "who": "Entertainment and regional publishers, TV listings sites, and local businesses running viewing events.",
+   "content": [
+    "One evergreen page per series that you reuse each year, not a new address every year.",
+    "A contestant guide with sourced short biographies.",
+    "A \"how to watch and vote\" page, which answers a practical question repeatedly asked in this kind of coverage."
+   ],
+   "timing": "Searches rose on 1 Nov, before the 16 Nov start, and last as long as the series runs. We have not established the finale date. Plan content for the run-up in future years, not only the broadcast.",
+   "caution": "Contestant pages concern real people. Stick to sourced, public facts and avoid speculation."
+  },
+  "status": "Sustained",
+  "published": 1,
+  "created": "2026-12-06",
+  "act0": 25
+ },
+ {
+  "slug": "hunger-games-sunrise-on-the-reaping",
+  "title": "The Hunger Games: Sunrise on the Reaping",
+  "tag": "Film",
+  "terms": [
+   "hunger games sunrise on the reaping"
+  ],
+  "first_iso": "2026-10-28",
+  "what": "A film adapting Suzanne Collins's prequel novel, set on the morning of the 50th Hunger Games, 24 years before the first story. Directed by Francis Lawrence for Lionsgate.",
+  "why": [
+   "Lionsgate set a worldwide cinema release of 20 November 2026 (<a href=\"https://comingsoon.net/movies/news/1755992-sunrise-on-the-reaping-movie-release-date-set-for-hunger-games-prequel\" rel=\"noopener\" target=\"_blank\">ComingSoon</a>, <a href=\"https://editorial.rottentomatoes.com/article/everything-we-know-about-the-hunger-games-sunrise-on-the-reaping/\" rel=\"noopener\" target=\"_blank\">Rotten Tomatoes</a>).",
+   "UK searches rose about three weeks before release, consistent with trailers and pre-release coverage, and stayed elevated."
+  ],
+  "open": "One page in our results claims a premiere in late October 2026; the others say 20 November, so it is treated as unreliable. We have not found box-office figures or reviews, so we cannot say what keeps searches high after opening.",
+  "src": [
+   [
+    "ComingSoon",
+    "https://comingsoon.net/movies/news/1755992-sunrise-on-the-reaping-movie-release-date-set-for-hunger-games-prequel"
+   ],
+   [
+    "Rotten Tomatoes",
+    "https://editorial.rottentomatoes.com/article/everything-we-know-about-the-hunger-games-sunrise-on-the-reaping/"
+   ],
+   [
+    "Empire",
+    "https://empireonline.com/movies/news/hunger-games-sunrise-on-the-reaping-movie-confirmed-2026"
+   ]
+  ],
+  "seo": {
+   "intent": "Informational (\"release date\", \"cast\", \"story\") plus how to watch and what to read first.",
+   "who": "Cinemas and venues, book retailers, streaming guides, film blogs. For a venue client this is event-adjacent: screenings, themed nights.",
+   "content": [
+    "A \"what to read or watch first\" guide for the series, which helps people arriving at the new film.",
+    "A book versus film comparison once reviews and the film are out.",
+    "Local pages for cinemas: showtimes and screenings."
+   ],
+   "timing": "Searches rose on 28 Oct, about three weeks before the 20 Nov release, and stayed elevated. The run-up is the opportunity; after release the interest typically shifts to where to watch, which our data does not yet show.",
+   "caution": "Avoid spoilers in titles and descriptions. Film studios guard their imagery, so do not reuse official stills without permission."
+  },
+  "status": "Sustained",
+  "published": 1,
+  "created": "2026-12-06",
+  "act0": 28
+ },
+ {
+  "slug": "nvidia-share-price",
+  "title": "Nvidia share price",
+  "tag": "Markets",
+  "terms": [
+   "nvidia share price",
+   "nvidia stock"
+  ],
+  "first_iso": "2026-11-06",
+  "what": "The listed price of Nvidia, the AI chip maker, one of the most-watched shares in the world.",
+  "why": [
+   "Nvidia reported its third-quarter results on 17 November 2026. Reported revenue was about $115.8 billion against analyst expectations near $108.9 billion (<a href=\"https://www.techpowerup.com/354965/nvidia-reports-q3-2026-earnings-of-usd-115-8-billion\" rel=\"noopener\" target=\"_blank\">TechPowerUp</a>, <a href=\"https://finviz.com/news/424463/nvidia-shares-rise-3-as-revenue-doubles-to-11584-billion-and-company-raises-ai-growth-forecast\" rel=\"noopener\" target=\"_blank\">Finviz</a>).",
+   "Searches started rising on 6 November, before the results, which fits the usual run-up to a major earnings date. Kiplinger reports shares fell 12.8% the week before (<a href=\"https://www.kiplinger.com/news/live/nvidia-earnings-live-updates-and-commentary-november-2026\" rel=\"noopener\" target=\"_blank\">Kiplinger</a>)."
+  ],
+  "open": "Sources disagree on how the shares moved after the results (one recap says up about 3% before the market opened, another says down 2.9%). We do not state a direction. Not investment advice.",
+  "src": [
+   [
+    "TechPowerUp",
+    "https://www.techpowerup.com/354965/nvidia-reports-q3-2026-earnings-of-usd-115-8-billion"
+   ],
+   [
+    "Finviz",
+    "https://finviz.com/news/424463/nvidia-shares-rise-3-as-revenue-doubles-to-11584-billion-and-company-raises-ai-growth-forecast"
+   ],
+   [
+    "Kiplinger",
+    "https://www.kiplinger.com/news/live/nvidia-earnings-live-updates-and-commentary-november-2026"
+   ]
+  ],
+  "seo": {
+   "intent": "Mostly informational and time-sensitive: what is the price, why did it move.",
+   "who": "Established financial publishers and brokers. Others should think twice.",
+   "content": [
+    "A dated explainer on each earnings report, quoting the company's own figures.",
+    "A plain-English guide to what Nvidia does and why its results are watched."
+   ],
+   "timing": "Searches rose on 6 Nov, ahead of the 17 Nov results. Earnings dates repeat each quarter, so a page can be prepared in advance.",
+   "caution": "Finance is a sensitive topic (\"your money or your life\") where Google expects strong expertise and sourcing, and live prices need a data feed, not an article. A small business without that authority is unlikely to compete. This page is not investment advice."
+  },
+  "status": "Sustained",
+  "published": 1,
+  "created": "2026-12-06",
+  "act0": 22
+ },
+ {
+  "slug": "heated-blankets-and-oodie",
+  "title": "Heated blankets and wearable blankets (Oodie)",
+  "tag": "Home and energy",
+  "terms": [
+   "heated blanket",
+   "oodie"
+  ],
+  "first_iso": "2026-10-08",
+  "what": "Electric blankets and heated throws, and the Oodie, a wearable blanket hoodie that is not electrically heated.",
+  "why": [
+   "People are looking for ways to keep warm without heating the whole home. Octopus Energy has promoted the idea, \"heat the human, not the home\", including free electric blankets for some vulnerable customers (<a href=\"https://octopus.energy/blog/free-electric-blankets-for-our-most-vulnerable/\" rel=\"noopener\" target=\"_blank\">Octopus Energy</a>, <a href=\"https://www.businessgreen.com/news/4361673/heat-human-home-octopus-energy-powers-electric-blanket-offer-vulnerable-customers\" rel=\"noopener\" target=\"_blank\">BusinessGreen</a>).",
+   "Uswitch published a November 2026 press release on households planning to buy warming gadgets as bills rise (<a href=\"https://www.uswitch.com/media-centre/2026/11/heat-child-o-mine-three-fifths-of-gen-z-households-plan-to-buy-warming-gadgets-as-energy-bills-set-to-rocket/\" rel=\"noopener\" target=\"_blank\">Uswitch</a>)."
+  ],
+  "open": "Cost claims vary by source: one calculator estimates about \u00a318 a winter to run a 100W blanket (<a href=\"https://www.householdmoneysaving.com/how-much-does-an-electric-blanket-cost-to-run/\" rel=\"noopener\" target=\"_blank\">Household Money Saving</a>), while Octopus's 10 to 20% saving is the supplier's own figure. No source here measures what an Oodie saves, and some articles are from earlier years.",
+  "src": [
+   [
+    "Octopus Energy",
+    "https://octopus.energy/blog/free-electric-blankets-for-our-most-vulnerable/"
+   ],
+   [
+    "Uswitch",
+    "https://www.uswitch.com/media-centre/2026/11/heat-child-o-mine-three-fifths-of-gen-z-households-plan-to-buy-warming-gadgets-as-energy-bills-set-to-rocket/"
+   ],
+   [
+    "Household Money Saving",
+    "https://www.householdmoneysaving.com/how-much-does-an-electric-blanket-cost-to-run/"
+   ]
+  ],
+  "seo": {
+   "intent": "Commercial: people comparing and ready to buy, and cost-conscious (\"is it cheap to run\").",
+   "who": "Retailers of blankets and home goods, energy comparison and advice sites, local energy-efficiency firms.",
+   "content": [
+    "A running-cost guide with a simple calculator and clearly sourced assumptions.",
+    "A buying guide comparing types (electric blanket, heated throw, wearable blanket), kept honest about what each does.",
+    "Safety guidance on use, which can build trust."
+   ],
+   "timing": "Searches first rose on 8 Oct and were elevated on all of the last 28 days, which suggests a winter-long window. Because it is seasonal, one evergreen page refreshed each autumn, published earlier than October, will beat starting again each year. That last point is our judgement, not a measured result.",
+   "caution": "Do not promise savings you cannot source. Supplier figures (such as Octopus's 10 to 20%) must be labelled as the supplier's own claim."
+  },
+  "status": "Sustained",
+  "published": 1,
+  "created": "2026-12-06",
+  "act0": 28
+ }
+]

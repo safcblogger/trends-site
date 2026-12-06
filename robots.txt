@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /automation/
 Sitemap: https://trends.cultureddigital.co.uk/sitemap.xml
